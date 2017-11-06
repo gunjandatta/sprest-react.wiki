@@ -1,0 +1,1 @@
+[Click Here](https://github.com/gunjandatta/sprest/wiki) to view the wiki for the SharePoint REST Framework.
