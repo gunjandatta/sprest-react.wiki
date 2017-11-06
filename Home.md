@@ -1,1 +1,1 @@
-[Click Here](https://github.com/gunjandatta/sprest/wiki) to view the wiki for the SharePoint REST Framework.
+[Click Here](https://github.com/gunjandatta/sprest/wiki/react) to view the wiki information for the react components.
