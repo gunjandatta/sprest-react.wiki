@@ -1,1 +1,1 @@
-[Click Here](https://github.com/gunjandatta/sprest/wiki/react) to view the wiki information for the react components.
+[Click Here](https://gunjandatta.github.io/react/) to view the wiki information for the react components.
